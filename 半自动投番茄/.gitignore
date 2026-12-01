@@ -1,6 +1,0 @@
-__pycache__/
-*.pyc
-*.pyo
-out.png
-.venv/
-.env
